@@ -1,0 +1,14 @@
+D:\Prasanna's Laptop\Personal\AI's\HuggingFaceDemo\HuggingFace\HuggingFace\obj\Debug\net10.0\HuggingFace.GeneratedMSBuildEditorConfig.editorconfig
+D:\Prasanna's Laptop\Personal\AI's\HuggingFaceDemo\HuggingFace\HuggingFace\obj\Debug\net10.0\HuggingFace.AssemblyInfoInputs.cache
+D:\Prasanna's Laptop\Personal\AI's\HuggingFaceDemo\HuggingFace\HuggingFace\obj\Debug\net10.0\HuggingFace.AssemblyInfo.cs
+D:\Prasanna's Laptop\Personal\AI's\HuggingFaceDemo\HuggingFace\HuggingFace\obj\Debug\net10.0\HuggingFace.csproj.CoreCompileInputs.cache
+D:\Prasanna's Laptop\Personal\AI's\HuggingFaceDemo\HuggingFace\HuggingFace\bin\Debug\net10.0\HuggingFace.exe
+D:\Prasanna's Laptop\Personal\AI's\HuggingFaceDemo\HuggingFace\HuggingFace\bin\Debug\net10.0\HuggingFace.deps.json
+D:\Prasanna's Laptop\Personal\AI's\HuggingFaceDemo\HuggingFace\HuggingFace\bin\Debug\net10.0\HuggingFace.runtimeconfig.json
+D:\Prasanna's Laptop\Personal\AI's\HuggingFaceDemo\HuggingFace\HuggingFace\bin\Debug\net10.0\HuggingFace.dll
+D:\Prasanna's Laptop\Personal\AI's\HuggingFaceDemo\HuggingFace\HuggingFace\bin\Debug\net10.0\HuggingFace.pdb
+D:\Prasanna's Laptop\Personal\AI's\HuggingFaceDemo\HuggingFace\HuggingFace\obj\Debug\net10.0\HuggingFace.dll
+D:\Prasanna's Laptop\Personal\AI's\HuggingFaceDemo\HuggingFace\HuggingFace\obj\Debug\net10.0\refint\HuggingFace.dll
+D:\Prasanna's Laptop\Personal\AI's\HuggingFaceDemo\HuggingFace\HuggingFace\obj\Debug\net10.0\HuggingFace.pdb
+D:\Prasanna's Laptop\Personal\AI's\HuggingFaceDemo\HuggingFace\HuggingFace\obj\Debug\net10.0\HuggingFace.genruntimeconfig.cache
+D:\Prasanna's Laptop\Personal\AI's\HuggingFaceDemo\HuggingFace\HuggingFace\obj\Debug\net10.0\ref\HuggingFace.dll

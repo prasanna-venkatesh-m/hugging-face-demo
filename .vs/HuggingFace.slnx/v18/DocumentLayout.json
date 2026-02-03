@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Prasanna\u0027s Laptop\\Personal\\AI\u0027s\\HuggingFaceDemo\\HuggingFace\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{967D23A9-1D0B-473A-B43D-53171531EE90}|HuggingFace\\HuggingFace.csproj|d:\\prasanna\u0027s laptop\\personal\\ai\u0027s\\huggingfacedemo\\huggingface\\huggingface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{967D23A9-1D0B-473A-B43D-53171531EE90}|HuggingFace\\HuggingFace.csproj|solutionrelative:huggingface\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Prasanna\u0027s Laptop\\Personal\\AI\u0027s\\HuggingFaceDemo\\HuggingFace\\HuggingFace\\Program.cs",
+              "RelativeDocumentMoniker": "HuggingFace\\Program.cs",
+              "ToolTip": "D:\\Prasanna\u0027s Laptop\\Personal\\AI\u0027s\\HuggingFaceDemo\\HuggingFace\\HuggingFace\\Program.cs",
+              "RelativeToolTip": "HuggingFace\\Program.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAABwAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T15:40:35.02Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
